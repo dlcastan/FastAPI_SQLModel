@@ -1,0 +1,60 @@
+{
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Cien años de soledad",
+      "descripcion": "Novela de realismo mágico escrita por Gabriel García Márquez",
+      "categoria": "novela",
+      "precio": 3200.5,
+      "stock": 12
+    },
+    {
+      "id": 2,
+      "titulo": "El principito",
+      "descripcion": "Obra clásica de Antoine de Saint-Exupéry",
+      "categoria": "literatura infantil",
+      "precio": 1800.0,
+      "stock": 25
+    },
+    {
+      "id": 3,
+      "titulo": "1984",
+      "descripcion": "Novela distópica de George Orwell",
+      "categoria": "ciencia ficción",
+      "precio": 2500.0,
+      "stock": 8
+    }
+  ],
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Diego",
+      "email": "Diego@mail.com",
+      "telefono": "123456789"
+    },
+    {
+      "id": 2,
+      "nombre": "Matías",
+      "email": "matias@mail.com",
+      "telefono": "123456789"
+    }
+  ],
+  "ordenes": [
+    {
+      "id": 1,
+      "cliente_id": 1,
+      "libro_id": 2,
+      "cantidad": 2,
+      "total": 3600.0,
+      "fecha": "2025-06-25"
+    },
+    {
+      "id": 2,
+      "cliente_id": 2,
+      "libro_id": 1,
+      "cantidad": 1,
+      "total": 3200.5,
+      "fecha": "2025-06-26"
+    }
+  ]
+}
